@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:01.711970",
+      "extracted_at": "2026-11-29T13:59:10.175527",
       "file_path": "data/bronze/repositories_detailed.json",
       "record_count": 5
     }
@@ -141,7 +141,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:00.090586",
+      "extracted_at": "2026-11-29T13:59:09.010591",
       "file_path": "data/bronze/repo_java-services.json"
     }
   },
@@ -280,7 +280,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:00.554611",
+      "extracted_at": "2026-11-29T13:59:09.324251",
       "file_path": "data/bronze/repo_demo-repository.json"
     }
   },
@@ -419,7 +419,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:00.956549",
+      "extracted_at": "2026-11-29T13:59:09.604101",
       "file_path": "data/bronze/repo_ajuda-documentacao.json"
     }
   },
@@ -558,7 +558,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:01.337411",
+      "extracted_at": "2026-11-29T13:59:09.897406",
       "file_path": "data/bronze/repo_eventos-angular.json"
     }
   },
@@ -697,7 +697,7 @@
     "network_count": 0,
     "subscribers_count": 1,
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:01.711763",
+      "extracted_at": "2026-11-29T13:59:10.175179",
       "file_path": "data/bronze/repo_crispy-octo-cluster.json"
     }
   }
