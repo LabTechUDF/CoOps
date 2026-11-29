@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-11-28T13:57:35.485703",
+      "extracted_at": "2026-11-29T13:59:42.594997",
       "file_path": "data/silver/repository_collaboration_analysis.json",
       "record_count": 7
     }
@@ -10,10 +10,10 @@
     "repo": "python-services",
     "contributor_count": 5,
     "contributors": [
+      "Lucasdoreac",
       "GuiMcs00",
       "danrleypereira",
       "pedruck",
-      "Lucasdoreac",
       "Gabriel-br07"
     ],
     "potential_collaborations": 10,
@@ -24,10 +24,10 @@
     "repo": "java-services",
     "contributor_count": 4,
     "contributors": [
-      "danrleypereira",
-      "tauisilva",
+      "leltonborges",
       "MartinsArtur",
-      "leltonborges"
+      "tauisilva",
+      "danrleypereira"
     ],
     "potential_collaborations": 6,
     "actual_collaborations": 6,
@@ -50,8 +50,8 @@
     "contributor_count": 3,
     "contributors": [
       "eduardasf",
-      "tauisilva",
-      "MartinsArtur"
+      "MartinsArtur",
+      "tauisilva"
     ],
     "potential_collaborations": 3,
     "actual_collaborations": 3,
