@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-04T05:46:51.766611",
+      "extracted_at": "2026-12-05T14:03:50.527530",
       "file_path": "data/silver/members_analytics.json",
       "record_count": 5
     }
@@ -19,9 +19,9 @@
     "following": 26,
     "created_at": "2018-08-22T11:37:06Z",
     "updated_at": "2026-11-05T15:07:13Z",
-    "maturity_score": 65.19399619441788,
+    "maturity_score": 65.19432655452239,
     "status": "established",
-    "account_age_days": 3025
+    "account_age_days": 3027
   },
   {
     "login": "danrleypereira",
@@ -36,9 +36,9 @@
     "following": 43,
     "created_at": "2015-04-20T00:48:52Z",
     "updated_at": "2026-11-11T11:53:23Z",
-    "maturity_score": 96.91663021157679,
+    "maturity_score": 96.91674792788103,
     "status": "established",
-    "account_age_days": 4246
+    "account_age_days": 4247
   },
   {
     "login": "MartinsArtur",
@@ -53,9 +53,9 @@
     "following": 8,
     "created_at": "2019-09-05T16:11:04Z",
     "updated_at": "2026-12-02T12:35:02Z",
-    "maturity_score": 49.68830501806994,
+    "maturity_score": 49.68849387548484,
     "status": "new",
-    "account_age_days": 2646
+    "account_age_days": 2647
   },
   {
     "login": "GuiMcs00",
@@ -70,9 +70,9 @@
     "following": 42,
     "created_at": "2022-08-23T00:44:38Z",
     "updated_at": "2026-11-10T03:20:32Z",
-    "maturity_score": 50.263566751416555,
+    "maturity_score": 50.2638861382048,
     "status": "established",
-    "account_age_days": 1564
+    "account_age_days": 1565
   },
   {
     "login": "eduardasf",
@@ -87,8 +87,8 @@
     "following": 4,
     "created_at": "2023-10-08T19:17:43Z",
     "updated_at": "2026-11-09T22:59:03Z",
-    "maturity_score": 44.213459540985184,
+    "maturity_score": 44.21389300438468,
     "status": "established",
-    "account_age_days": 1152
+    "account_age_days": 1153
   }
 ]
