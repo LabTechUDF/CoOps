@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-11T21:45:14.811246",
+      "extracted_at": "2026-12-12T20:28:47.339161",
       "file_path": "data/silver/repository_collaboration_analysis.json",
       "record_count": 7
     }
@@ -11,10 +11,10 @@
     "contributor_count": 5,
     "contributors": [
       "GuiMcs00",
-      "Lucasdoreac",
+      "danrleypereira",
       "Gabriel-br07",
       "pedruck",
-      "danrleypereira"
+      "Lucasdoreac"
     ],
     "potential_collaborations": 10,
     "actual_collaborations": 10,
@@ -24,8 +24,8 @@
     "repo": "java-services",
     "contributor_count": 4,
     "contributors": [
-      "tauisilva",
       "leltonborges",
+      "tauisilva",
       "danrleypereira",
       "MartinsArtur"
     ],
@@ -37,8 +37,8 @@
     "repo": "interfaces-usuario",
     "contributor_count": 3,
     "contributors": [
-      "GuiMcs00",
       "Bappoz",
+      "GuiMcs00",
       "danrleypereira"
     ],
     "potential_collaborations": 3,
@@ -49,8 +49,8 @@
     "repo": "eventos-angular",
     "contributor_count": 3,
     "contributors": [
-      "tauisilva",
       "eduardasf",
+      "tauisilva",
       "MartinsArtur"
     ],
     "potential_collaborations": 3,
