@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-14T22:01:51.558175",
+      "extracted_at": "2026-12-16T00:57:47.014872",
       "file_path": "data/silver/collaboration_edges.json",
       "record_count": 20
     }
@@ -28,16 +28,7 @@
     "collaboration_type": "same_repository"
   },
   {
-    "source": "Gabriel-br07",
-    "target": "pedruck",
-    "weight": 1,
-    "repos": [
-      "python-services"
-    ],
-    "collaboration_type": "same_repository"
-  },
-  {
-    "source": "Gabriel-br07",
+    "source": "GuiMcs00",
     "target": "Lucasdoreac",
     "weight": 1,
     "repos": [
@@ -55,43 +46,16 @@
     "collaboration_type": "same_repository"
   },
   {
+    "source": "GuiMcs00",
+    "target": "pedruck",
+    "weight": 1,
+    "repos": [
+      "python-services"
+    ],
+    "collaboration_type": "same_repository"
+  },
+  {
     "source": "Gabriel-br07",
-    "target": "danrleypereira",
-    "weight": 1,
-    "repos": [
-      "python-services"
-    ],
-    "collaboration_type": "same_repository"
-  },
-  {
-    "source": "Lucasdoreac",
-    "target": "pedruck",
-    "weight": 1,
-    "repos": [
-      "python-services"
-    ],
-    "collaboration_type": "same_repository"
-  },
-  {
-    "source": "GuiMcs00",
-    "target": "pedruck",
-    "weight": 1,
-    "repos": [
-      "python-services"
-    ],
-    "collaboration_type": "same_repository"
-  },
-  {
-    "source": "danrleypereira",
-    "target": "pedruck",
-    "weight": 1,
-    "repos": [
-      "python-services"
-    ],
-    "collaboration_type": "same_repository"
-  },
-  {
-    "source": "GuiMcs00",
     "target": "Lucasdoreac",
     "weight": 1,
     "repos": [
@@ -102,6 +66,42 @@
   {
     "source": "Lucasdoreac",
     "target": "danrleypereira",
+    "weight": 1,
+    "repos": [
+      "python-services"
+    ],
+    "collaboration_type": "same_repository"
+  },
+  {
+    "source": "Lucasdoreac",
+    "target": "pedruck",
+    "weight": 1,
+    "repos": [
+      "python-services"
+    ],
+    "collaboration_type": "same_repository"
+  },
+  {
+    "source": "Gabriel-br07",
+    "target": "danrleypereira",
+    "weight": 1,
+    "repos": [
+      "python-services"
+    ],
+    "collaboration_type": "same_repository"
+  },
+  {
+    "source": "Gabriel-br07",
+    "target": "pedruck",
+    "weight": 1,
+    "repos": [
+      "python-services"
+    ],
+    "collaboration_type": "same_repository"
+  },
+  {
+    "source": "danrleypereira",
+    "target": "pedruck",
     "weight": 1,
     "repos": [
       "python-services"
@@ -145,7 +145,7 @@
     "collaboration_type": "same_repository"
   },
   {
-    "source": "MartinsArtur",
+    "source": "danrleypereira",
     "target": "leltonborges",
     "weight": 1,
     "repos": [
@@ -154,7 +154,7 @@
     "collaboration_type": "same_repository"
   },
   {
-    "source": "danrleypereira",
+    "source": "MartinsArtur",
     "target": "leltonborges",
     "weight": 1,
     "repos": [
