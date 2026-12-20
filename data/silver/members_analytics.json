@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-19T10:30:47.377926",
+      "extracted_at": "2026-12-20T10:37:56.019766",
       "file_path": "data/silver/members_analytics.json",
       "record_count": 5
     }
@@ -19,9 +19,9 @@
     "following": 26,
     "created_at": "2018-08-22T11:37:06Z",
     "updated_at": "2026-11-05T15:07:13Z",
-    "maturity_score": 65.19646859108241,
+    "maturity_score": 65.19663298365334,
     "status": "established",
-    "account_age_days": 3040
+    "account_age_days": 3041
   },
   {
     "login": "danrleypereira",
@@ -36,9 +36,9 @@
     "following": 43,
     "created_at": "2015-04-20T00:48:52Z",
     "updated_at": "2026-11-11T11:53:23Z",
-    "maturity_score": 96.19104016933194,
+    "maturity_score": 96.19115747138527,
     "status": "established",
-    "account_age_days": 4261
+    "account_age_days": 4262
   },
   {
     "login": "MartinsArtur",
@@ -53,9 +53,9 @@
     "following": 8,
     "created_at": "2019-09-05T16:11:04Z",
     "updated_at": "2026-12-18T01:38:01Z",
-    "maturity_score": 49.691130416433914,
+    "maturity_score": 49.691318209863354,
     "status": "new",
-    "account_age_days": 2661
+    "account_age_days": 2662
   },
   {
     "login": "GuiMcs00",
@@ -66,13 +66,13 @@
     "email": null,
     "bio": "Working on something great! :D",
     "public_repos": 35,
-    "followers": 5,
+    "followers": 6,
     "following": 42,
     "created_at": "2022-08-23T00:44:38Z",
     "updated_at": "2026-11-10T03:20:32Z",
-    "maturity_score": 50.26833626293993,
+    "maturity_score": 53.35166621507933,
     "status": "established",
-    "account_age_days": 1579
+    "account_age_days": 1580
   },
   {
     "login": "eduardasf",
@@ -87,8 +87,8 @@
     "following": 4,
     "created_at": "2023-10-08T19:17:43Z",
     "updated_at": "2026-12-10T05:01:00Z",
-    "maturity_score": 43.4151304027607,
+    "maturity_score": 43.41555830180265,
     "status": "established",
-    "account_age_days": 1167
+    "account_age_days": 1168
   }
 ]
