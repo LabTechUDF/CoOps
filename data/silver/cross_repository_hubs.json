@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-25T11:59:04.769898",
+      "extracted_at": "2026-12-26T11:30:14.115742",
       "file_path": "data/silver/cross_repository_hubs.json",
       "record_count": 4
     }
@@ -30,7 +30,7 @@
     "total_collaborators": 5
   },
   {
-    "user": "MartinsArtur",
+    "user": "tauisilva",
     "repositories": [
       "java-services",
       "eventos-angular"
@@ -39,7 +39,7 @@
     "total_collaborators": 4
   },
   {
-    "user": "tauisilva",
+    "user": "MartinsArtur",
     "repositories": [
       "java-services",
       "eventos-angular"
