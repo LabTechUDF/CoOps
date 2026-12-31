@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "extracted_at": "2026-12-30T12:36:44.365007",
+      "extracted_at": "2026-12-31T12:54:59.067593",
       "file_path": "data/silver/user_collaboration_metrics.json",
       "record_count": 10
     }
@@ -10,14 +10,14 @@
     "user": "danrleypereira",
     "collaborator_count": 8,
     "collaborators": [
-      "Gabriel-br07",
-      "Bappoz",
       "MartinsArtur",
-      "tauisilva",
+      "Lucasdoreac",
+      "Bappoz",
+      "leltonborges",
       "GuiMcs00",
       "pedruck",
-      "Lucasdoreac",
-      "leltonborges"
+      "tauisilva",
+      "Gabriel-br07"
     ],
     "repositories_contributed": 6
   },
@@ -25,22 +25,22 @@
     "user": "GuiMcs00",
     "collaborator_count": 5,
     "collaborators": [
-      "danrleypereira",
-      "Gabriel-br07",
+      "Lucasdoreac",
       "Bappoz",
+      "danrleypereira",
       "pedruck",
-      "Lucasdoreac"
+      "Gabriel-br07"
     ],
     "repositories_contributed": 3
   },
   {
-    "user": "Gabriel-br07",
+    "user": "Lucasdoreac",
     "collaborator_count": 4,
     "collaborators": [
-      "danrleypereira",
       "GuiMcs00",
       "pedruck",
-      "Lucasdoreac"
+      "danrleypereira",
+      "Gabriel-br07"
     ],
     "repositories_contributed": 1
   },
@@ -48,21 +48,21 @@
     "user": "pedruck",
     "collaborator_count": 4,
     "collaborators": [
-      "danrleypereira",
       "GuiMcs00",
       "Lucasdoreac",
+      "danrleypereira",
       "Gabriel-br07"
     ],
     "repositories_contributed": 1
   },
   {
-    "user": "Lucasdoreac",
+    "user": "Gabriel-br07",
     "collaborator_count": 4,
     "collaborators": [
-      "danrleypereira",
       "GuiMcs00",
-      "pedruck",
-      "Gabriel-br07"
+      "Lucasdoreac",
+      "danrleypereira",
+      "pedruck"
     ],
     "repositories_contributed": 1
   },
@@ -70,8 +70,8 @@
     "user": "tauisilva",
     "collaborator_count": 4,
     "collaborators": [
-      "danrleypereira",
       "MartinsArtur",
+      "danrleypereira",
       "eduardasf",
       "leltonborges"
     ],
@@ -82,9 +82,9 @@
     "collaborator_count": 4,
     "collaborators": [
       "danrleypereira",
+      "leltonborges",
       "tauisilva",
-      "eduardasf",
-      "leltonborges"
+      "eduardasf"
     ],
     "repositories_contributed": 2
   },
@@ -92,9 +92,9 @@
     "user": "leltonborges",
     "collaborator_count": 3,
     "collaborators": [
+      "MartinsArtur",
       "danrleypereira",
-      "tauisilva",
-      "MartinsArtur"
+      "tauisilva"
     ],
     "repositories_contributed": 1
   },
@@ -111,8 +111,8 @@
     "user": "eduardasf",
     "collaborator_count": 2,
     "collaborators": [
-      "tauisilva",
-      "MartinsArtur"
+      "MartinsArtur",
+      "tauisilva"
     ],
     "repositories_contributed": 1
   }
